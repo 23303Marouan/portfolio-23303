@@ -7,3 +7,25 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
+
+/* Neige (components/Snow.tsx) */
+.flocon {
+  position: absolute;
+  top: -10px;
+  border-radius: 9999px;
+  animation-name: neige;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes neige {
+  to {
+    transform: translate3d(30px, 105vh, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flocon {
+    display: none;
+  }
+}
