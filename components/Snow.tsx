@@ -1,18 +1,18 @@
 // Neige qui tombe en arrière-plan : 100 % CSS, aucun JavaScript dans le navigateur
-const flocons = Array.from({ length: 70 }, (_, i) => i)
+const FLOCONS = Array.from({ length: 70 }, (_, i) => i)
 
 export default function Snow() {
   return (
     <div
       aria-hidden
-      className="pointer-events-none fixed inset-0 z-50 overflow-hidden"
+      className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
     >
-      {flocons.map((i) => {
+      {FLOCONS.map((i) => {
         const taille = 2 + ((i * 7) % 5) // 2 à 6 px
         return (
           <span
             key={i}
-            className="flocon bg-sky-400/70 dark:bg-white"
+            className="flocon"
             style={{
               left: `${(i * 37) % 100}%`,
               width: taille,
