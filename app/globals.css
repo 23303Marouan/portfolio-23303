@@ -29,3 +29,8 @@
     display: none;
   }
 }
+
+/* Coins « squircle » comme sur iPhone (Chrome/Edge récents ; ailleurs : arrondi normal) */
+.squircle {
+  corner-shape: squircle;
+}

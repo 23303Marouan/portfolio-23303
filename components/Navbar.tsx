@@ -1,23 +1,24 @@
 import Link from 'next/link'
 
-const liens = [
+const LIENS = [
   { href: '/', texte: 'Accueil' },
   { href: '/blog', texte: 'Blog' },
+  { href: '/blog/new', texte: 'Ajouter un article' },
 ]
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/70 backdrop-blur-md dark:border-white/10 dark:bg-slate-950/60">
-      <nav className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/60 backdrop-blur-md">
+      <nav className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-3">
         <Link href="/" className="text-lg font-semibold tracking-tight">
           Marouan Jaghou
         </Link>
-        <ul className="flex gap-1 sm:gap-2">
-          {liens.map((lien) => (
+        <ul className="flex flex-wrap gap-1 sm:gap-2">
+          {LIENS.map((lien) => (
             <li key={lien.href}>
               <Link
                 href={lien.href}
-                className="rounded-xl px-3 py-1.5 text-sm transition hover:bg-slate-200 dark:hover:bg-white/10"
+                className="squircle rounded-2xl px-2.5 py-1.5 text-sm underline decoration-1 underline-offset-4 transition hover:bg-white/10 hover:no-underline sm:px-3"
               >
                 {lien.texte}
               </Link>
